@@ -132,4 +132,29 @@ Uygulama: Tıklamayla renk değiştiren ve hareket eden 3D butonlar/menüler.
 
 <img src="/images/09.png" width="30%">
 
+
+***11. Hafta: Dışarıdan 3D Model Yükleme (GLTF/GLB)***
+3D Formatlar (OBJ, FBX, GLTF/GLB) ve Neden GLTF Tercih Edilir?
+
+GLTFLoader ve DRACOLoader (Sıkıştırılmış modeller) kullanımı
+
+Blender’dan Three.js’e Model Dışa Aktarma (Export) İpuçları
+
+Uygulama: Blender'da tasarlanmış karmaşık bir 3D modelin web sahnesine eklenmesi.
+
+<img src="/images/11.png" width="30%">
+
+
+***12. Hafta: 3D Animasyonlar ve Model İçi Animasyonlar***
+Three.js AnimationMixer, AnimationClip ve AnimationAction sınıfları
+
+Blender’da hazırlanan karakter/nesne animasyonlarını kodla tetikleme
+
+Animasyonlar arası yumuşak geçişler (Cross-fading)
+
+Uygulama: Yürüyen/koşan bir 3D karakterin klavye tuşlarıyla kontrol edilmesi.
+
+<img src="/images/12.png" width="30%">
+
+
 <!-- yorumunuz -->
