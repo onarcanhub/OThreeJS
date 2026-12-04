@@ -168,7 +168,7 @@ Uygulama: Galaksi / Uzay boşluğu simülasyonu.
 <img src="/images/13.png" width="30%">
 
 
-<!--
+
 ***14. Hafta: Özel Geometriler ve BufferGeometry***
 
 `BufferGeometry` ile sıfırdan kodla geometrik yüzeyler oluşturma
@@ -181,7 +181,6 @@ Uygulama: Prosedürel olarak oluşturulan ve dalgalanan bir deniz/okyanus yüzey
 
 <img src="/images/14.png" width="30%">
 
--->
 
 
 <!-- yorumunuz -->
