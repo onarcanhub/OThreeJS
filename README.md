@@ -181,6 +181,16 @@ Uygulama: Prosedürel olarak oluşturulan ve dalgalanan bir deniz/okyanus yüzey
 
 <img src="/images/14.png" width="30%">
 
+<!--
+
+*** Dönem Sonu Ödevi ***
+Dijital Dünyada "Oyuncak" temalı ödeviniz için
+3 boyutlu bir tasarım yapınız.
+Ödeviniz için belirlediğiniz temayı uyarladıktan sonra, 
+hem projenizin felsefesini açıklayan hem de teknik detayları barındıran 
+örnek bir sunum/açıklama metni taslağı hazırlayınız.
+
+-->
 
 
 <!-- yorumunuz -->
