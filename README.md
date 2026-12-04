@@ -136,7 +136,7 @@ Uygulama: Tıklamayla renk değiştiren ve hareket eden 3D butonlar/menüler.
 ***11. Hafta: Dışarıdan 3D Model Yükleme (GLTF/GLB)***
 3D Formatlar (OBJ, FBX, GLTF/GLB) ve Neden GLTF Tercih Edilir?
 
-GLTFLoader ve DRACOLoader (Sıkıştırılmış modeller) kullanımı
+`GLTFLoader` ve `DRACOLoader` (Sıkıştırılmış modeller) kullanımı
 
 Blender’dan Three.js’e Model Dışa Aktarma (Export) İpuçları
 
@@ -146,7 +146,7 @@ Uygulama: Blender'da tasarlanmış karmaşık bir 3D modelin web sahnesine eklen
 
 
 ***12. Hafta: 3D Animasyonlar ve Model İçi Animasyonlar***
-Three.js AnimationMixer, AnimationClip ve AnimationAction sınıfları
+Three.js `AnimationMixer`, `AnimationClip` ve `AnimationAction` sınıfları
 
 Blender’da hazırlanan karakter/nesne animasyonlarını kodla tetikleme
 
@@ -155,6 +155,33 @@ Animasyonlar arası yumuşak geçişler (Cross-fading)
 Uygulama: Yürüyen/koşan bir 3D karakterin klavye tuşlarıyla kontrol edilmesi.
 
 <img src="/images/12.png" width="30%">
+
+***13. Hafta: Parçacık Sistemleri (Particle Systems)***
+`Points` ve `PointsMaterial` kullanımı
+
+Parçacıklarla Yağmur, Kar, Toz ve Yıldız Alanı Efektleri Oluşturma
+
+Özel Geometriler ile Binlerce Parçacığı Performanslı Yönetme
+
+Uygulama: Galaksi / Uzay boşluğu simülasyonu.
+
+<img src="/images/13.png" width="30%">
+
+
+<!--
+***14. Hafta: Özel Geometriler ve BufferGeometry***
+
+`BufferGeometry` ile sıfırdan kodla geometrik yüzeyler oluşturma
+
+Float32Array ile Pozisyon, Normal ve UV verilerini yönetme
+
+Matematiksel Fonksiyonlarla Dinamik Yüzeyler (Dalga, Arazi vb.) Üretme
+
+Uygulama: Prosedürel olarak oluşturulan ve dalgalanan bir deniz/okyanus yüzeyi.
+
+<img src="/images/14.png" width="30%">
+
+-->
 
 
 <!-- yorumunuz -->
